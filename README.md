@@ -1,7 +1,10 @@
 🍰 Cloud Bakery Website
+
 A modern bakery website built for a real client with an elegant UI, an admin panel for menu management, and WhatsApp ordering.
+
 🚀 Live Demo
 🔗 Website: https://room-for-tastebuds-website.karnatipragnasri0901.workers.dev/
+
 ✨ Features
 Beautiful responsive UI
 Dessert catalog
@@ -10,6 +13,7 @@ Firebase Firestore integration
 Cloudinary image hosting
 WhatsApp order integration
 Mobile-friendly design
+
 🛠️ Tech Stack
 React
 TypeScript
@@ -18,8 +22,10 @@ Firebase Firestore
 Cloudinary
 Tailwind CSS
 Cloudflare Workers
+
 📂 Installation
 bun install
 bun run dev
+
 👩‍💻 Author
 Pragna Sri
