@@ -3,7 +3,7 @@
 A modern bakery website built for a real client with an elegant UI, an admin panel for menu management, and WhatsApp ordering.
 
 🚀 Live Demo
-🔗 Website: https://room-for-tastebuds-website.karnatipragnasri0901.workers.dev/
+🔗 Website:https://tanstack-start-app.karnatipragnasri0901.workers.dev/
 
 ✨ Features
 Beautiful responsive UI
