@@ -29,3 +29,9 @@ bun run dev
 
 👩‍💻 Author
 Pragna Sri
+
+To run in VS Code:
+node --version
+npm --version
+npm ci
+npm run dev
